@@ -1,1 +1,1 @@
-![](insta_clone/wireframes/IMG_2482.JPG)
+![](https://github.com/pchavoshi/insta_clone/blob/master/wireframes/IMG_2482.JPG?raw=true)
