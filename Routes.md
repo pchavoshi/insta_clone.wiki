@@ -15,21 +15,27 @@ Endpoints
 **session**
 
 POST api/session 
+
 DELETE api/session 
 
 **users**
 
 POST api/users
+
 GET api/users/:id
 
 **photos**
 
 GET api/photos/:id
+
 POST api/photos
+
 DELETE api/photos/:id
+
 PATCH api/photos/:id
 
 **comments**
 
 DELETE api/comments/:id
+
 PATCH api/comments/:id
