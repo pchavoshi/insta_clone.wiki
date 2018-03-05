@@ -12,7 +12,7 @@
     *  Profile Header Bar (recycled) 
     *  Follow Toggle Button (recycled) 
     *  Photo Index Container 
-      *  Photo Index 
-      * Photo Index Item Container 
-        * Photo Index Item 
+        *  Photo Index 
+        * Photo Index Item Container 
+            * Photo Index Item 
      
