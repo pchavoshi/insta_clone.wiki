@@ -39,3 +39,7 @@ PATCH api/photos/:id
 DELETE api/comments/:id
 
 PATCH api/comments/:id
+
+GET api/comments/:id
+
+POST api/comments/:id 
