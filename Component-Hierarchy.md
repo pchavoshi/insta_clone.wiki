@@ -18,9 +18,9 @@
 
 ### Photo Show Modal 
 
-* Image Display 
-* Comment Main 
-    * Profile Header Bar (recycle)
+* Image Display (recycle)
+* Profile Header Bar (recycle)
+* Comment Main (recycle)
     * Comment List Container 
         * Comment List 
             * Comment List Item Container 
@@ -32,3 +32,30 @@
     * Likes Container 
         * Likes 
         * Likes Toggle Button 
+
+### Photo Form 
+(renders either:)
+* Add Photo Form Container 
+    * Photo Form  
+* Edit Photo Form Container 
+    * Photo Form 
+
+### Nav Bar 
+
+* User Search Container 
+    * User Search 
+        * User Search Index Container 
+            * User Search Index 
+                * User Search Index Item Container 
+                    * User Search Index Item 
+
+### Main/Feed 
+
+* Nav Bar 
+* Photos Index Container
+    * Photos Index 
+        * Photos Index Item Container 
+            * Photos Index Item 
+                * Profile Header Bar (recycle)
+                * Image Display (recycle)
+                * Comment Main (recycle)
