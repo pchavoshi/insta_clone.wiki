@@ -24,5 +24,11 @@
     * Comment List Container 
         * Comment List 
             * Comment List Item Container 
-* * * * * * * * Comment List Item 
-     
+                * Comment List Item 
+    * Add Comment Container 
+        * Comment Form 
+    * Edit Comment Container 
+        * Comment Form 
+    * Likes Container 
+        * Likes 
+        * Likes Toggle Button 
