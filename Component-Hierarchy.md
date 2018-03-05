@@ -15,4 +15,14 @@
         *  Photo Index 
         * Photo Index Item Container 
             * Photo Index Item 
+
+### Photo Show Modal 
+
+* Image Display 
+* Comment Main 
+    * Profile Header Bar (recycle)
+    * Comment List Container 
+        * Comment List 
+            * Comment List Item Container 
+* * * * * * * * Comment List Item 
      
