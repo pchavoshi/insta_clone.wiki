@@ -10,34 +10,34 @@
 
 ## Endpoints 
 
-**session**
+### Session 
 
-POST api/session 
+* POST api/session 
 
-DELETE api/session 
+* DELETE api/session 
 
-**users**
+### Users
 
-POST api/users
+* POST api/users
 
-GET api/users/:id
+* GET api/users/:id
 
-**photos**
+### Photos
 
-GET api/photos/:id
+* GET api/photos/:id
 
-POST api/photos
+* POST api/photos
 
-DELETE api/photos/:id
+* DELETE api/photos/:id
 
-PATCH api/photos/:id
+* PATCH api/photos/:id
 
-**comments**
+### Comments
 
-DELETE api/comments/:id
+* DELETE api/comments/:id
 
-PATCH api/comments/:id
+* PATCH api/comments/:id
 
-GET api/comments/:id
+* GET api/comments/:id
 
-POST api/comments/:id 
+* POST api/comments/:id 
