@@ -1,9 +1,9 @@
 ### Auth Page 
 (renders either:)
 *  Create User Form Container
-  * User Form
+    * User Form
 *  Sign In User Form Container 
-  * User Form 
+    * User Form 
 
 ### User Show Page 
 
