@@ -1,4 +1,4 @@
-### Feature 1### 
+### Feature 1
 New account creation, login, and guest/demo login 
 
 ### Feature 2### 
