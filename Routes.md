@@ -1,5 +1,4 @@
-Front End Routes 
-***
+## Front End Routes 
 
 * /signIn
 * /signUp
@@ -9,8 +8,7 @@ Front End Routes
 
 -- may need to include routes for photo form + photo show page depending on modal y/n
 
-Endpoints 
-***
+## Endpoints 
 
 **session**
 
