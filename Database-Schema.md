@@ -8,15 +8,36 @@
 | password_digest | integer | presence, true |
 
 
-
-
 ### Photos Table 
 
-| id | user_id (FK) | likes | current_user_likes 
-|---|---|---|---|
+| column name | data type | details |
+|---|---|---|
+| id | integer | | 
+| user_id | integer | foreign key, presence, true |
+
 
 ### Comments Table 
 
-| id | photo_id (FK) | comment_parent_id (FK) | user_id (FK) |
-|---|---|---|---|
+| column name | data type | details |
+|---|---|---|
+| id | integer | | 
+| photo_id | integer | foreign key, presence, true | 
+| comment_parent_id | integer | foreign key | 
+| user_id | integer | foreign key, presence, true | 
 
+*if going to implement comment likes need a user_id/comments_id "likes" join table 
+
+
+### Follows Join Table 
+
+| column name | data type | details |
+|---|---|---|
+| following_id | integer | user_id foreign key, presence, true | 
+| user_id | integer | foreign key, presence, true | 
+
+### Likes Join Table 
+
+| column name | data type | details |
+|---|---|---|
+| user_id | integer | foreign key, presence, true | 
+| photo_id | integer | foreign key, presence, true | 
