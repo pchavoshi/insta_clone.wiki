@@ -4,9 +4,11 @@
     photos: {
       1: {
         id: 1,
-        user_id: (foreign key) 11,
+        user_id: 11,
         likes: 12,
-        current_user_likes: false
+        current_user_likes: false, 
+        comment_ids: [id, id, id], 
+        image_url: "google.com" 
       }
     },
     users: {
@@ -14,16 +16,18 @@
         id: 25,
         username: "blue_toucan",
         img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
-        followed_users: (foreign key) [id, id, id, id],
-        photo_ids: (foreign key) [id, id, id]
+        followed_users: [id, id, id, id],
+        photo_ids: [id, id, id], 
+        following_users: [id, id, id],
+        comment_ids: [id, id, id],
       }
     },
     comments: {
        12: {
         id: 12, 
-        photo_id: (foreign key) 25, 
-        comment_parent_id: (foreign key) 1, 
-        user_id: (foreign key) 1
+        photo_id: 25, 
+        comment_parent_id: 1, 
+        user_id: 1
      },
   ui: {
     loading: true/false
@@ -33,8 +37,6 @@
   },
   session: {
     id: 57,
-    username: "blue_hawk",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
   }
 }
 ```
