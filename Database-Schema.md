@@ -16,7 +16,7 @@
 | user_id | integer | foreign key, presence, true |
 
 
-### Comments Table 
+### Comments Table *make sure these entries are deleted upon photo deletion 
 
 | column name | data type | details |
 |---|---|---|
