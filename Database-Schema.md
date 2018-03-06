@@ -1,7 +1,13 @@
 ### Users Table 
 
-| id | username | session_token | password_digest | image_url | following_users (FK) | 
-|---|---|---|---|---|---|
+| column name | data type | details |
+|---|---|---|
+| id | integer | |
+| username | string | presence, true, uniqueness, true |
+| session_token | integer | presence, true | 
+| password_digest | integer | presence, true |
+
+
 
 
 ### Photos Table 
