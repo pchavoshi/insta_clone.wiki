@@ -34,10 +34,16 @@
 
 ### `comments`
 
-* `DELETE api/comments/:id`
+* `DELETE api/photos/photo_id/comments/:id`
 
-* `PATCH api/comments/:id`
+* `PATCH api/photos/photo_id/comments/:id`
 
-* `GET api/comments/:id`
+* `POST api/photos/photo_id/comments`
 
-* `POST api/comments/:id `
+### `likes`
+
+* `POST api/photos/photo_id/likes`
+
+*how will following information be fetched? 
+
+
