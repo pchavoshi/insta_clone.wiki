@@ -1,28 +1,28 @@
 ## Front End Routes 
 
-* /signIn
-* /signUp
-* /feed
-* /users/userId
-* /home 
+* `/signIn`
+* `/signUp`
+* `/feed`
+* `/users/userId`
+* `/home `
 
 -- may need to include routes for photo form + photo show page depending on modal y/n
 
 ## Endpoints 
 
-### Session 
+### `session `
 
 * POST api/session 
 
 * DELETE api/session 
 
-### Users
+### `users`
 
 * POST api/users
 
 * GET api/users/:id
 
-### Photos
+### `photos`
 
 * GET api/photos/:id
 
@@ -32,7 +32,7 @@
 
 * PATCH api/photos/:id
 
-### Comments
+### `comments`
 
 * DELETE api/comments/:id
 
