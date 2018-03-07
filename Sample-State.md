@@ -33,7 +33,9 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: {
+        ["Incorrect username/password combination"]
+    }
   },
   session: {
     id: 57,
