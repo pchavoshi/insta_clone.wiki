@@ -4,8 +4,8 @@
 |---|---|---|
 | id | integer | |
 | username | string | presence, true, uniqueness, true |
-| session_token | integer | presence, true | 
-| password_digest | integer | presence, true |
+| session_token | string | presence, true | 
+| password_digest | string | presence, true |
 
 
 ### Photos Table 
