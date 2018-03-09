@@ -14,6 +14,7 @@
 |---|---|---|
 | id | integer | | 
 | user_id | integer | foreign key, presence, true |
+| caption | text | presence, true |
 
 
 ### Comments Table 
