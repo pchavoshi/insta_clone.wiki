@@ -22,6 +22,8 @@
 
 * `GET api/users/:id`
 
+-- may add an edit user option 
+
 ### `photos`
 
 * `GET api/photos/:id`
