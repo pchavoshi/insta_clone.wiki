@@ -44,6 +44,12 @@
 
 * `POST api/photos/photo_id/likes`
 
-*how will following information be fetched? 
+* `DELETE api/photos/photo_id/likes`
+
+### `follows`
+
+* `POST api/users/user_id/follows`
+
+* `DELETE api/users/user_id/follows/follow_id`
 
 
