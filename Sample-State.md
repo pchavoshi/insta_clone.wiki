@@ -11,7 +11,7 @@
         image_url: "google.com" 
       }
     },
-    users: {
+    user: {
       25: {
         id: 25,
         username: "blue_toucan",
